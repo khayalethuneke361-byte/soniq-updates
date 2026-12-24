@@ -1,1 +1,8 @@
-{"versionCode":11,"versionName":"2.2.1","apk":"soniQ.apk","sha256":"e1fd59c0d8e2fa109e5ff0095f46ee659992ad83e441f4af169fc5f3ceb1323a","size":2876062,"notes":"YouTube tab now opens through real Chrome sign-in - signing into YouTube/Google actually works now, instead of being blocked."}
+{
+ "versionCode": 12,
+ "versionName": "2.3.0",
+ "apk": "soniQ.apk",
+ "sha256": "0376720fdc0b95455933be7fea3c51a9588d550b416c922f1335f41eab0e8f7b",
+ "size": 2022585,
+ "notes": "New: mood mixes and custom wallpapers. The Online tab has been removed."
+}
