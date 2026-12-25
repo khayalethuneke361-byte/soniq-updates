@@ -1,8 +1,8 @@
 {
- "versionCode": 13,
- "versionName": "2.4.0",
+ "versionCode": 14,
+ "versionName": "2.4.1",
  "apk": "soniQ.apk",
- "sha256": "68179af836a27bfe7fe02afde0de28df0f5773f04af8d0b997b72c4a3eab87d4",
- "size": 2048541,
- "notes": "New: sorting, folder view, delete and share, edit song info, ringtone, volume levelling, headphone resume, Android Auto and playlist import/export."
+ "sha256": "7e6502e366dadfaad8fce1b7fb5eddcfee0143cba7b31204a15c274fd50a9b6b",
+ "size": 2048633,
+ "notes": "Fixed: Newest and Recently added now list songs in the correct order."
 }
