@@ -1,8 +1,8 @@
 {
- "versionCode": 14,
- "versionName": "2.4.1",
- "apk": "soniQ.apk",
- "sha256": "7e6502e366dadfaad8fce1b7fb5eddcfee0143cba7b31204a15c274fd50a9b6b",
- "size": 2048633,
- "notes": "Fixed: Newest and Recently added now list songs in the correct order."
+  "versionCode": 15,
+  "versionName": "2.5.0",
+  "apk": "soniQ.apk",
+  "sha256": "a5c205a338eafc1b26c916e206de035e8a8479a73042c68c41bd46ba20e3d861",
+  "size": 2056801,
+  "notes": "New: sync your songs to soniQ on your Windows laptop over Wi-Fi (Settings, Sync with laptop)."
 }
