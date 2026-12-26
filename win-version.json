@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "1.1.1",
   "url": "https://github.com/khayalethuneke361-byte/soniq-updates/raw/main/soniQ.exe",
-  "sha256": "79e052b8180617ea97f2b7f0254f4a128af157f76088cb24521b935e8e4b175f",
-  "size": 72556466,
-  "notes": "New look that matches soniQ on your phone."
+  "sha256": "a2254c11c9d12bc8c714b274c42a5dd2979b1284f0887417f617e29ccb883740",
+  "size": 72557491,
+  "notes": "New look that matches your phone, and updates are now found even when soniQ is in the tray."
 }
